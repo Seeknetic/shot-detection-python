@@ -25,7 +25,7 @@ You also need:
 
 On first run, the package downloads the default model automatically:
 
-- URL: `http://download.shotai.io/model/shot-detection/transnetv2_open_fp16.onnx`
+- URL: `https://download.shotai.io/model/shot-detection/transnetv2_open_fp16.onnx`
 - cache dir:
   - Linux/macOS: `~/.cache/seeknetic-shot-detection/models/`
   - Windows: `%LOCALAPPDATA%\\seeknetic-shot-detection\\models\\`

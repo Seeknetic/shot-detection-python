@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .errors import ShotDetectionError
 
-DEFAULT_MODEL_URL = "http://download.shotai.io/model/shot-detection/transnetv2_open_fp16.onnx"
+DEFAULT_MODEL_URL = "https://download.shotai.io/model/shot-detection/transnetv2_open_fp16.onnx"
 DEFAULT_MODEL_FILENAME = "transnetv2_open_fp16.onnx"
 DEFAULT_CACHE_DIRNAME = "seeknetic-shot-detection"
 
