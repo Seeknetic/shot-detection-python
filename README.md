@@ -1,5 +1,7 @@
 # Shot Detection Python
 
+[![PyPI version](https://img.shields.io/pypi/v/shot-detection.svg)](https://pypi.org/project/shot-detection/)
+
 Standalone Python package for shot boundary detection.
 
 It takes a video file, runs TransNetV2-style ONNX inference on low-resolution RGB frames, and returns shot ranges with millisecond timestamps.
