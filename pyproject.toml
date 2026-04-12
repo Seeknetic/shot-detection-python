@@ -1,5 +1,5 @@
 [project]
-name = "seeknetic-shot-detection"
+name = "shot-detection"
 version = "0.1.0"
 description = "Standalone Python shot boundary detection package for splitting videos into shots"
 readme = "README.md"
@@ -28,8 +28,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Seeknetic/Seeknetic-SDK"
-Repository = "https://github.com/Seeknetic/Seeknetic-SDK"
+Homepage = "https://github.com/Seeknetic/shot-detection-python"
+Repository = "https://github.com/Seeknetic/shot-detection-python"
 
 [project.optional-dependencies]
 dev = [
@@ -41,7 +41,7 @@ requires = ["hatchling>=1.26,<2"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/seeknetic_shot_detection"]
+packages = ["src/shot_detection"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,8 +1,10 @@
-# Seeknetic Shot Detection Python
+# Shot Detection Python
 
 Standalone Python package for shot boundary detection.
 
 It takes a video file, runs TransNetV2-style ONNX inference on low-resolution RGB frames, and returns shot ranges with millisecond timestamps.
+
+Built by [Seeknetic](https://www.seeknetic.com/). If you want to make video shots searchable and enable more professional video understanding workflows, visit [seeknetic.com](https://www.seeknetic.com/).
 
 ## What it does
 
@@ -15,7 +17,13 @@ It takes a video file, runs TransNetV2-style ONNX inference on low-resolution RG
 ## Installation
 
 ```bash
-pip install seeknetic-shot-detection
+pip install shot-detection
+```
+
+Import from `shot_detection`:
+
+```python
+from shot_detection import ShotDetector
 ```
 
 You also need:
@@ -27,15 +35,15 @@ On first run, the package downloads the default model automatically:
 
 - URL: `https://download.shotai.io/model/shot-detection/transnetv2_open_fp16.onnx`
 - cache dir:
-  - Linux/macOS: `~/.cache/seeknetic-shot-detection/models/`
-  - Windows: `%LOCALAPPDATA%\\seeknetic-shot-detection\\models\\`
+  - Linux/macOS: `~/.cache/shot-detection/models/`
+  - Windows: `%LOCALAPPDATA%\\shot-detection\\models\\`
 
-You can override the cache root with `SEEKNETIC_SHOT_DETECTION_CACHE_DIR`.
+You can override the cache root with `SHOT_DETECTION_CACHE_DIR`.
 
 ## Usage
 
 ```python
-from seeknetic_shot_detection import ShotDetector
+from shot_detection import ShotDetector
 
 detector = ShotDetector()
 shots = detector.detect("/path/to/video.mp4")
@@ -47,7 +55,7 @@ for shot in shots:
 ## Advanced usage
 
 ```python
-from seeknetic_shot_detection import detect_shots
+from shot_detection import detect_shots
 
 shots = detect_shots(
     video_path="/path/to/video.mp4",
@@ -59,7 +67,7 @@ shots = detect_shots(
 ## Custom model path
 
 ```python
-from seeknetic_shot_detection import ShotDetector
+from shot_detection import ShotDetector
 
 detector = ShotDetector(model_path="/path/to/custom-transnetv2.onnx")
 ```

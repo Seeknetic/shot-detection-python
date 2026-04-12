@@ -1,5 +1,5 @@
-from seeknetic_shot_detection.detector import boundaries_to_shots, find_peaks, merge_short_shots
-from seeknetic_shot_detection.types import ShotBoundary, ShotSegment
+from shot_detection.detector import boundaries_to_shots, find_peaks, merge_short_shots
+from shot_detection.types import ShotBoundary, ShotSegment
 
 
 def test_find_peaks_prefers_stronger_peak_when_too_close() -> None:

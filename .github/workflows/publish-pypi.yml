@@ -41,7 +41,7 @@ jobs:
 
     environment:
       name: pypi
-      url: https://pypi.org/project/seeknetic-shot-detection/
+      url: https://pypi.org/project/shot-detection/
 
     steps:
       - name: Download distributions

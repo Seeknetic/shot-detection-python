@@ -9,11 +9,11 @@ from .errors import ShotDetectionError
 
 DEFAULT_MODEL_URL = "https://download.shotai.io/model/shot-detection/transnetv2_open_fp16.onnx"
 DEFAULT_MODEL_FILENAME = "transnetv2_open_fp16.onnx"
-DEFAULT_CACHE_DIRNAME = "seeknetic-shot-detection"
+DEFAULT_CACHE_DIRNAME = "shot-detection"
 
 
 def get_default_cache_dir() -> Path:
-    override = os.environ.get("SEEKNETIC_SHOT_DETECTION_CACHE_DIR")
+    override = os.environ.get("SHOT_DETECTION_CACHE_DIR")
     if override:
         return Path(override).expanduser()
 

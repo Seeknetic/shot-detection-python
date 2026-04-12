@@ -3,7 +3,7 @@ from __future__ import annotations
 import io
 from pathlib import Path
 
-from seeknetic_shot_detection.model_manager import ensure_default_model, get_default_model_path
+from shot_detection.model_manager import ensure_default_model, get_default_model_path
 
 
 class _FakeResponse:
@@ -33,7 +33,7 @@ def test_ensure_default_model_downloads_once(monkeypatch, tmp_path: Path) -> Non
         calls.append(url)
         return _FakeResponse(payload)
 
-    monkeypatch.setattr("seeknetic_shot_detection.model_manager.urllib.request.urlopen", fake_urlopen)
+    monkeypatch.setattr("shot_detection.model_manager.urllib.request.urlopen", fake_urlopen)
 
     model_path = ensure_default_model(cache_dir=tmp_path)
     assert model_path.is_file()
