@@ -1,5 +1,7 @@
 # Seeknetic SDK Integration
 
+English | [简体中文](seeknetic-sdk-integration.zh-CN.md)
+
 This guide shows how to combine `shot-detection` with the [Seeknetic Python SDK](https://pypi.org/project/seeknetic/) for shot-level embedding or tagging workflows.
 
 ## Requirements
