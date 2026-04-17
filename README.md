@@ -112,9 +112,16 @@ from shot_detection import ShotDetector
 video_path = "/path/to/video.mp4"
 shots = ShotDetector().detect(video_path)
 client = Seeknetic(api_key=os.environ["SEEKNETIC_API_KEY"])
+submitted_requests = {}
 
 for shot in shots:
     request_id = str(uuid.uuid4())
+    submitted_requests[shot.index] = {
+        "request_id": request_id,
+        "start_ms": shot.start_ms,
+        "end_ms": shot.end_ms,
+    }
+
     upload = client.preprocess_and_upload(
         video_path=video_path,
         service="embedding",
@@ -130,6 +137,8 @@ for shot in shots:
         },
         request_id=upload.request_id,
     )
+
+print(submitted_requests)
 ```
 
 For tagging, switch `service="embedding"` to `service="tagging"` and use `client.video_tagging.submit_async_job(...)`.
