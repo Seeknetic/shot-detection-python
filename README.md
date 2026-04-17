@@ -96,6 +96,8 @@ The SDK expects a `SEEKNETIC_API_KEY` environment variable:
 export SEEKNETIC_API_KEY="your_api_key"
 ```
 
+You can get an API key at [accounts.seeknetic.com](https://accounts.seeknetic.com/). This is a paid service.
+
 ### Shot-level embedding workflow
 
 This is a practical way to make detected shots searchable: first detect shot ranges locally, then submit each shot as a separate Seeknetic embedding job using `start_ms` and `end_ms`.
